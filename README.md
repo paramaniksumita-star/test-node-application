@@ -17,6 +17,7 @@ and the Elasticsearch `service.name` field.
 | `GET /health` | Health check and info log |
 | `GET /success` | Successful response and info log |
 | `GET /error` | HTTP 500 response and structured error log |
+<<<<<<< HEAD
 | `GET /coding-error` | Reproducible null-profile `TypeError` for agent/fix testing |
 
 From the repository root, rebuild and start both test services:
@@ -29,6 +30,8 @@ Trigger and inspect the coding-error response:
 curl.exe -i http://localhost:3021/coding-error
 ```
 It returns HTTP 500 and writes the stack trace and source line to the structured log. Expected diagnosis: `profile` is null before `profile.name` is read. Expected fix: use a null-safe access with a clear fallback value.
+=======
+>>>>>>> origin/main
 
 Error logs are written as one JSON document per line to
 `/app/logs/test-node-application.log` in Docker. The event includes a stack

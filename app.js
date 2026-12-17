@@ -58,6 +58,7 @@ const server = http.createServer((request, response) => {
     return;
   }
 
+<<<<<<< HEAD
   if (request.method === 'GET' && url.pathname === '/coding-error') {
     try {
       const profile = null;
@@ -77,6 +78,8 @@ const server = http.createServer((request, response) => {
     return;
   }
 
+=======
+>>>>>>> origin/main
   log('warn', 'Route not found', requestId, null, 404);
   response.writeHead(404, { 'Content-Type': 'application/json' });
   response.end(JSON.stringify({ success: false, error: 'Route not found', requestId }));
