@@ -58,10 +58,6 @@ const server = http.createServer((request, response) => {
     return;
   }
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 5a88873 (Initial Node.js test application)
   if (request.method === 'GET' && url.pathname === '/coding-error') {
     try {
       const profile = null;
@@ -80,12 +76,7 @@ const server = http.createServer((request, response) => {
     }
     return;
   }
-
-<<<<<<< HEAD
-=======
->>>>>>> origin/main
-=======
->>>>>>> 5a88873 (Initial Node.js test application)
+  
   log('warn', 'Route not found', requestId, null, 404);
   response.writeHead(404, { 'Content-Type': 'application/json' });
   response.end(JSON.stringify({ success: false, error: 'Route not found', requestId }));
